@@ -1,5 +1,31 @@
 # @stll/cli
 
+## 10.0.0
+
+### Major Changes
+
+- [#12801](https://github.com/stella/stella/pull/12801) [`a6ed0f7`](https://github.com/stella/stella/commit/a6ed0f7200068c329ac0f6458fb76fede20a78b6) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `stella capability lists items-comments-create` is removed, and with it `lists.items.comments.create.json` from the `./capabilities/*.json` entrypoint. A list item is a task: write its comments with `tasks comments-create`.
+
+### Minor Changes
+
+- [#12727](https://github.com/stella/stella/pull/12727) [`38f1b30`](https://github.com/stella/stella/commit/38f1b303f84fb3117883b6b91b93676fcb302e78) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `stella chat messages list` says where an empty thread's first turn would run, on the member's computer or in the cloud, following the choice the member made last.
+
+- [#12791](https://github.com/stella/stella/pull/12791) [`a816ef0`](https://github.com/stella/stella/commit/a816ef05ec2ef09853fc9f20259a7b4e31b2c512) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Contact updates name the version they were read at: `save_contact` takes `expected_updated_at` with `contact_id`, `contacts.update` takes `expectedUpdatedAt`, and `read_contact` and `save_contact` return `updatedAt`. A contact changed in between is refused and nothing is saved.
+
+- [#12739](https://github.com/stella/stella/pull/12739) [`cac6433`](https://github.com/stella/stella/commit/cac643342ec16ba0c0c1eaf21eee8ebce510561e) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `stella capability tasks comments-list`, `comments-create`, `comments-update` and `comments-delete` read and write the comments on a task, and `tasks people-list` lists the people a comment can name.
+
+- [#12730](https://github.com/stella/stella/pull/12730) [`8f99d08`](https://github.com/stella/stella/commit/8f99d08c091f1ec7f6a44b4bff17d9c9cf549ad4) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `sharepoint.links.create` and `sharepoint.links.push` start a background write and answer with its run; read how it ended with the new `sharepoint.write-runs.get`. `sharepoint.links.push` takes the `versionId` to write.
+
+### Patch Changes
+
+- [#12737](https://github.com/stella/stella/pull/12737) [`d8c81d2`](https://github.com/stella/stella/commit/d8c81d2a33b13f0cef85900e91e5b381a30f2db6) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Mark `catalogue.install` as supporting keyed retries in the capability catalog and return the id of the installed skill.
+
+- [#12737](https://github.com/stella/stella/pull/12737) [`d8c81d2`](https://github.com/stella/stella/commit/d8c81d2a33b13f0cef85900e91e5b381a30f2db6) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Mark `matters.members.add` as supporting keyed retries in the capability catalog.
+
+- [#12764](https://github.com/stella/stella/pull/12764) [`2d8ac2d`](https://github.com/stella/stella/commit/2d8ac2d1bb90010a89b0d9cde2f4030533435a11) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Refresh the MCP client and schema validation dependencies.
+- Updated dependencies [[`624d8ec`](https://github.com/stella/stella/commit/624d8ec97a96b2523273c578ca0522a7741de4d0)]:
+  - @stll/agent-input@0.8.1
+
 ## 9.22.0
 
 ### Minor Changes
